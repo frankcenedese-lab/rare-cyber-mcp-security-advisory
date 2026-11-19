@@ -45,7 +45,7 @@ The two original assessment files below predate this standard: they record findi
 
 ## Original assessment files
 
-The results above come from two assessment files recorded in the AWS lab on 2026-11-10: [the default build](scan-vulnerable.json) (non-compliant, three findings) and [the hardened build](scan-hardened.json) (all three passed).
+The results above come from two assessment files recorded in the AWS lab on 2026-11-10: [the default build](scan-vulnerable.json) (non-compliant, three findings) and [the hardened build](scan-hardened.json) (all three passed). The AWS account ID in both files has been anonymized and replaced with AWS's documentation placeholder, `123456789012`.
 
 !!! note "Correction to the hardened file"
     The hardened file is labelled `AWS-Microsoft-Hardened-TRIAD` (TRIAD was the lab's working name for its hardening steps), and its descriptions mention Azure API Management and Sentinel. No Microsoft component was tested; the results apply to the AWS lab only. The file also credits token validation with filtering injection: token validation authenticates callers, while content inspection is what flagged the injected content. The files are kept unedited; this page states the corrected scope.
