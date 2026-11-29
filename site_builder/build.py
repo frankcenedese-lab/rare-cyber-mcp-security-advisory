@@ -155,6 +155,7 @@ def main() -> None:
     for old, new in REDIRECTS.items():
         (OUT / old).write_text(f'<!doctype html><meta charset="utf-8"><meta http-equiv="refresh" content="0; url={new}">'
                                f'<link rel="canonical" href="{new}"><a href="{new}">This page has moved.</a>')
+    shutil.copy2(HERE / "assets" / "og-cover.png", OUT / "og-cover.png")
     (OUT / ".nojekyll").write_text("")
     print(f"Built {len(PAGES) + 1} pages to {OUT.relative_to(REPO)}/")
 
